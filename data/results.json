@@ -1,0 +1,61 @@
+{
+  "problem": 454,
+  "title": "Exact strict prefix records of M_n = min_{0 < i < n} (p_{n+i} + p_{n-i} - 2*p_n) for 2 <= n <= 20,000,000,000",
+  "baseline": {
+    "epad_report": "10,000,000 (20 records, max 148)",
+    "david_balsa_i14fdu": "100,000,000 (22 records, max 218, verified)",
+    "backlands420_xa34hr": "5,000,000,000 (26 records, max 284, partial — unverified above 2e7)"
+  },
+  "frontier": {
+    "N": 20000000000,
+    "p_N": 518649879439,
+    "total_primes_sieved": 41447637317,
+    "total_records": 29,
+    "new_records_above_5e9": 3,
+    "max_M": 388,
+    "engine_a": {
+      "algorithm": "Incremental Wheel-30 segmented sieve (SUB=4096, LOCAL_WIN=2048, B=65536, T=218)",
+      "total_cands": 13861,
+      "exact_checked": 273,
+      "hash": "7f8abd982c044c56",
+      "elapsed_s": 406.042
+    },
+    "engine_b": {
+      "algorithm": "Incremental Wheel-6 segmented sieve (SUB=8192, LOCAL_WIN=4096, B=32768, T=200)",
+      "total_cands": 22205,
+      "exact_checked": 204,
+      "elapsed_s": 594.211
+    }
+  },
+  "records": [
+    {"rank": 1, "n": 2, "p_n": 3, "M_n": 1, "arg_i": 1},
+    {"rank": 2, "n": 4, "p_n": 7, "M_n": 2, "arg_i": 1},
+    {"rank": 3, "n": 21, "p_n": 73, "M_n": 4, "arg_i": 1},
+    {"rank": 4, "n": 30, "p_n": 113, "M_n": 10, "arg_i": 1},
+    {"rank": 5, "n": 189, "p_n": 1129, "M_n": 12, "arg_i": 2},
+    {"rank": 6, "n": 217, "p_n": 1327, "M_n": 18, "arg_i": 40},
+    {"rank": 7, "n": 985, "p_n": 7759, "M_n": 24, "arg_i": 20},
+    {"rank": 8, "n": 1847, "p_n": 15823, "M_n": 26, "arg_i": 10},
+    {"rank": 9, "n": 4612, "p_n": 44293, "M_n": 32, "arg_i": 115},
+    {"rank": 10, "n": 9834, "p_n": 102701, "M_n": 38, "arg_i": 1},
+    {"rank": 11, "n": 14357, "p_n": 155921, "M_n": 58, "arg_i": 1},
+    {"rank": 12, "n": 63536, "p_n": 794249, "M_n": 68, "arg_i": 1},
+    {"rank": 13, "n": 189689, "p_n": 2597117, "M_n": 70, "arg_i": 1},
+    {"rank": 14, "n": 266856, "p_n": 3751919, "M_n": 72, "arg_i": 3},
+    {"rank": 15, "n": 298595, "p_n": 4234537, "M_n": 78, "arg_i": 1},
+    {"rank": 16, "n": 316504, "p_n": 4508341, "M_n": 82, "arg_i": 1},
+    {"rank": 17, "n": 381415, "p_n": 5509453, "M_n": 88, "arg_i": 2},
+    {"rank": 18, "n": 733588, "p_n": 11113933, "M_n": 90, "arg_i": 6},
+    {"rank": 19, "n": 765401, "p_n": 11630503, "M_n": 118, "arg_i": 1},
+    {"rank": 20, "n": 2886673, "p_n": 47973257, "M_n": 148, "arg_i": 1},
+    {"rank": 21, "n": 11766312, "p_n": 213158279, "M_n": 202, "arg_i": 3},
+    {"rank": 22, "n": 27355651, "p_n": 520058533, "M_n": 218, "arg_i": 1},
+    {"rank": 23, "n": 292090918, "p_n": 6282735829, "M_n": 226, "arg_i": 2},
+    {"rank": 24, "n": 307628667, "p_n": 6633716527, "M_n": 246, "arg_i": 397076},
+    {"rank": 25, "n": 1292628097, "p_n": 29821997753, "M_n": 254, "arg_i": 1},
+    {"rank": 26, "n": 1655256640, "p_n": 38616785593, "M_n": 284, "arg_i": 4},
+    {"rank": 27, "n": 5353210078, "p_n": 131460832753, "M_n": 298, "arg_i": 5},
+    {"rank": 28, "n": 9339028614, "p_n": 234768456199, "M_n": 314, "arg_i": 2},
+    {"rank": 29, "n": 14839749733, "p_n": 380215809577, "M_n": 388, "arg_i": 2}
+  ]
+}
