@@ -157,7 +157,7 @@ def main():
 
     if args.self_test:
         verify_all(data)
-        # Plant a fault on new record 29 (corrupt M_n from 388 to 390)
+        # Plant a fault on record 29 (corrupt M_n from 388 to 390)
         bad = json.loads(json.dumps(data))
         bad["records"][-1]["M_n"] = 390
         caught = False
@@ -176,7 +176,7 @@ def main():
     print(
         "VERIFIED: All 29 strict records through n=20,000,000,000 pass deterministic primality, "
         "monotonicity, exact brute-force recomputation (ranks 1-12, n<=70,000), and local radius-60 "
-        "exact prime-neighborhood attainment checks (including new records 298, 314, 388)."
+        "exact prime-neighborhood attainment checks (independently confirming records 298, 314, 388 from Juan Beltran's 24 Dec 2026 submission)."
     )
 
 
